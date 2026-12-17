@@ -1,0 +1,25 @@
+{
+  "name": "nailed-it-contracting",
+  "private": true,
+  "description": "Website for Nailed it Contracting & Roofing LLC - roofing, remodels, concrete and siding in Sequim, WA.",
+  "version": "1.0.0",
+  "license": "UNLICENSED",
+  "scripts": {
+    "develop": "gatsby develop -p 9012",
+    "start": "gatsby develop -p 9012",
+    "build": "gatsby build",
+    "serve": "gatsby serve -p 9012",
+    "clean": "gatsby clean",
+    "shots": "node scripts/shots.mjs http://localhost:9012/",
+    "images": "node scripts/freepik.mjs"
+  },
+  "dependencies": {
+    "gatsby": "^5.16.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^26.1.0",
+    "sharp": "^0.33.5"
+  }
+}
